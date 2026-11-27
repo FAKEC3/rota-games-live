@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>ROTA GAMES LIVE</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: transparent;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.faixa {
+  width: 100vw;
+  height: 100px;
+  background: linear-gradient(90deg, #120B24, #290A40, #120B24);
+  border-top: 4px solid #FF00CC;
+  border-bottom: 4px solid #00EAFF;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.movimento {
+  display: flex;
+  width: max-content;
+  flex-shrink: 0;
+  animation: rolar 22s linear infinite;
+}
+
+.grupo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.grupo span {
+  font-size: 36px;
+  font-weight: 900;
+  padding: 0 30px;
+}
+
+.azul {
+  color: #00EAFF;
+  text-shadow: 0 0 8px #00EAFF;
+}
+
+.rosa {
+  color: #FF40CC;
+  text-shadow: 0 0 8px #FF00CC;
+}
+
+.amarelo {
+  color: #FFDD00;
+}
+
+.branco {
+  color: #FFFFFF;
+}
+
+@keyframes rolar {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+</style>
+</head>
+<body>
+
+<div class="faixa">
+  <div class="movimento">
+
+    <div class="grupo">
+      <span class="azul">🎮 ROTA GAMES</span>
+      <span class="rosa">❤️ DEIXE SEU LIKE</span>
+      <span class="branco">🌹 50 ROSAS = 5 ESTRELAS</span>
+      <span class="amarelo">🔥 BORA PRA CIMA!</span>
+      <span class="azul">💬 PARTICIPE DO CHAT</span>
+      <span class="rosa">⭐ SIGA NOSSO CANAL</span>
+    </div>
+
+    <div class="grupo" aria-hidden="true">
+      <span class="azul">🎮 ROTA GAMES</span>
+      <span class="rosa">❤️ DEIXE SEU LIKE</span>
+      <span class="branco">🌹 50 ROSAS = 5 ESTRELAS</span>
+      <span class="amarelo">🔥 BORA PRA CIMA!</span>
+      <span class="azul">💬 PARTICIPE DO CHAT</span>
+      <span class="rosa">⭐ SIGA NOSSO CANAL</span>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
