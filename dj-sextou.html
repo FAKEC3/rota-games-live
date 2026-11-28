@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+body {
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+  font-family: Arial, sans-serif;
+}
+.faixa {
+  height: 100px;
+  box-sizing: border-box;
+  background: linear-gradient(90deg,#10051f,#320a45,#10051f);
+  border-top: 4px solid #ff00aa;
+  border-bottom: 4px solid #00dfff;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.movimento {
+  display: flex;
+  width: max-content;
+  flex-shrink: 0;
+  animation: passar 36s linear infinite;
+}
+.grupo {
+  white-space: nowrap;
+  font-size: 36px;
+  font-weight: 900;
+}
+span {
+  padding: 0 35px;
+  text-shadow: 0 0 8px currentColor;
+}
+@keyframes passar {
+  to { transform: translateX(-50%); }
+}
+</style>
+</head>
+<body>
+<div class="faixa">
+<div class="movimento" id="texto">
+<div class="grupo">
+<span style="color:gold">🔥 SEXTOU, GALERA!</span>
+<span style="color:hotpink">❤️ FELIZ SEXTA A TODOS!</span>
+<span style="color:cyan">🎧 QUAL A SUA CIDADE?</span>
+<span style="color:white">🎶 PEÇA SUA MÚSICA!</span>
+<span style="color:hotpink">💌 MANDE SUA DEDICATÓRIA!</span>
+<span style="color:gold">⭐ SIGA E COMPARTILHE!</span>
+</div>
+</div>
+</div>
+<script>
+const t = document.getElementById('texto');
+t.appendChild(t.firstElementChild.cloneNode(true));
+</script>
+</body>
+</html>
