@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>DJ AO VIVO</title>
+<style>
+body {
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+  font-family: Arial, sans-serif;
+}
+.faixa {
+  height: 100px;
+  box-sizing: border-box;
+  background: linear-gradient(90deg,#09001a,#390b50,#09001a);
+  border-top: 4px solid #ff00cc;
+  border-bottom: 4px solid #00eaff;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.movimento {
+  display: flex;
+  width: max-content;
+  flex-shrink: 0;
+  animation: passar 45s linear infinite;
+}
+.grupo {
+  white-space: nowrap;
+  font-size: 36px;
+  font-weight: 900;
+}
+span {
+  padding: 0 35px;
+  text-shadow: 0 0 9px currentColor;
+}
+@keyframes passar {
+  to { transform: translateX(-50%); }
+}
+</style>
+</head>
+<body>
+
+<div class="faixa">
+<div class="movimento" id="texto"></div>
+</div>
+
+<script>
+const dias = [
+  "DOMINGOU! FELIZ DOMINGO!",
+  "FELIZ SEGUNDA-FEIRA!",
+  "FELIZ TERÇA-FEIRA!",
+  "FELIZ QUARTA-FEIRA!",
+  "QUINTOU, GALERA!",
+  "SEXTOU, GALERA!",
+  "SABADOU, GALERA!"
+];
+
+function atualizar() {
+  const dia = new Date().getDay();
+  const conteudo = `
+  <div class="grupo">
+  <span style="color:gold">🔥 ${dias[dia]}</span>
+  <span style="color:cyan">🎧 DJ AO VIVO!</span>
+  <span style="color:hotpink">❤️ DEIXE SEU LIKE!</span>
+  <span style="color:white">🌎 QUAL A SUA CIDADE?</span>
+  <span style="color:gold">🎶 PEÇA SUA MÚSICA!</span>
+  <span style="color:hotpink">💌 MANDE SUA DEDICATÓRIA!</span>
+  <span style="color:cyan">🎵 CURTA OS GRANDES SUCESSOS!</span>
+  <span style="color:white">🌹 UM ABRAÇO A TODOS!</span>
+  <span style="color:gold">⭐ SIGA E COMPARTILHE!</span>
+  </div>`;
+  document.getElementById("texto").innerHTML =
+  conteudo + conteudo;
+}
+
+atualizar();
+setInterval(atualizar,60000);
+</script>
+
+</body>
+</html>
